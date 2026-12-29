@@ -1,0 +1,33 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: rgb(150, 97, 143);
+    color: #ffffff;
+    font-family: "Fredoka", sans-serif;
+    line-height: 1.6;
+}
+
+/* Page */
+
+.page {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.page h1 {
+    font-size: 40px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: rgb(110, 5, 110);
+}
+
+.game-intro {
+    margin: 8px 0 24px;
+    font-size: 18px;
+}
