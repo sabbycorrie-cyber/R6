@@ -1,18 +1,21 @@
 /* Main app component */
-import DogGame from "./components/DogGame.jsx";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import Register from "./pages/Register";
+import Login from "./pages/Login";
+import Game from "./pages/Game";
 
 function App() {
 
-    /* Render page */
+    /* Pages */
     return (
-        <main className="page">
-            <h1>Guess the Dog Breed</h1>
-            <p className="game-intro">
-                A random dog from the Dog API appears.
-            </p>
-
-            <DogGame />
-        </main>
+        <BrowserRouter>
+            <Routes>
+                <Route path="/" element={<Register />} />
+                <Route path="/register" element={<Register />} />
+                <Route path="/login" element={<Login />} />
+                <Route path="/game" element={<Game />} />
+            </Routes>
+        </BrowserRouter>
     );
 }
 
